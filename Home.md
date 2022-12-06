@@ -11,5 +11,6 @@ $ rpmdev-setuptree
 
 * start postgresql server of target version
 * `make`
+* `sudo make install`
 * `make installcheck`
 * `make rpms`   # You can see the rpm files in `($TOP)/RPMS/x86_64`
