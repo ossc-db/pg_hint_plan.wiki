@@ -7,8 +7,7 @@ Welcome to the pg_hint_plan wiki!
 * build
 
 ```
-sudo su -
-make install
+sudo make install
 ```
 
 * tests
