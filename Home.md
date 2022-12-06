@@ -2,7 +2,13 @@ Welcome to the pg_hint_plan wiki!
 
 # How to create rpms
 
-* create environments for rpmbuild 
+* create environments for rpmbuild
+
+```
+$ su - postgres
+$ rpmdev-setuptree
+```
+
 * start postgresql server of target version
 * `make`
 * `make installcheck`
