@@ -22,5 +22,5 @@ make installcheck
 ```
 su - postgres
 make rpms
-ls RPMS/x86_64/*  # You can see the rpm files in `($TOP)/RPMS/x86_64`
+ls RPMS/x86_64/*  # You can see the rpm files
 ``` 
